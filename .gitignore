@@ -21,3 +21,11 @@ test-results/
 .qbit-toolkit/ai-context/backups/
 .qbit-toolkit/ai-context/transactions/
 # qbit-toolkit:ai-context:end
+
+/user-docs/node_modules/
+/user-docs/.docusaurus/
+/user-docs/build/
+/user-docs/.bun-tmp/
+/user-docs/playwright-report/
+/user-docs/test-results/
+/user-docs/coverage/
