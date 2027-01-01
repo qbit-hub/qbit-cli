@@ -41,23 +41,19 @@ jobs:
   docs:
     name: user-docs
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: user-docs
     steps:
       - name: Checkout
         uses: actions/checkout@v6
-
-      - name: Setup Bun
-        uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.0
+          persist-credentials: false
 
-      - name: Install documentation dependencies
-        run: bun install --frozen-lockfile
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
 
-      - name: Install Playwright Chromium
-        run: bunx playwright install --with-deps chromium
+      - name: Validate the documentation contract
+        run: node --test .github/pages/docs-contract.test.mjs
 
-      - name: Validate documentation
-        run: bun run check
+      - name: Build the legacy URL redirects
+        run: node .github/pages/build.mjs

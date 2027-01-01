@@ -31,12 +31,10 @@
 
 ## User Documentation
 
-- `qbit-ai-toolkit/website` is the canonical Qbit documentation template. Clone its structure, shared CSS, homepage layout, Docusaurus/React/Bun/search stack, RTL/LTR behavior, tests, and deployment conventions; override only CLI content, CLI routes/assets, locale-default routing, base paths, and repository-specific links. Pin the consumed template revision in `user-docs/template.source.json`.
-- Public end-user documentation lives under `user-docs/` and is deployed from this repository to GitHub Pages.
-- Persian is the default locale and English lives under `user-docs/i18n/en/docusaurus-plugin-content-docs/current/`; keep sidebar and page coverage in parity.
+- Public end-user documentation lives under `user-docs/` and is rendered by the Qbit Developer Docs Portal. GitHub Pages forwards legacy URLs.
+- Persian is the default locale and English lives under `user-docs/i18n/en/docusaurus-plugin-content-docs/current/`. Keep guide coverage in parity.
 - Ground command behavior in the current stable CLI source and tests. Keep download asset names aligned with `.github/workflows/release.yml` and `src/os/upgrade.rs`.
-- Documentation code/config changes require Unit, Integration, and Playwright E2E coverage under `user-docs/tests/`.
-- Docusaurus build output and local documentation dependencies are generated artifacts and must not be committed.
+- Validate the documentation contract with `node --test .github/pages/docs-contract.test.mjs` and build redirects with `node .github/pages/build.mjs`.
 
 ## Commit & Pull Request Guidelines
 

@@ -4,13 +4,9 @@ Qbit is a cross-platform developer command line that turns repetitive environmen
 
 ## User documentation & download
 
-The end-user guide, platform installation steps, command reference, configuration examples, and direct latest-release download links are published at:
+The end-user guide, platform installation steps, command reference, configuration examples, and download links are published on the [Qbit Developer Docs Portal](https://docs.qbit.click/cli/). GitHub Pages forwards existing documentation URLs to the Portal.
 
-- https://qbit-hub.github.io/qbit-cli/
-
-Documentation source lives in `user-docs/` in this repository so command and release changes can be validated against the user guide in the same CI pipeline.
-
-The site is cloned from the canonical Qbit documentation template at `qbit-ai-toolkit/website`. `user-docs/template.source.json` pins the exact template revision and shared presentation hashes; only CLI content/routes/assets, Persian-as-default routing, the Pages base path, and repository-specific links are overridden.
+The canonical Markdown and translations remain in `user-docs/`. The `user-docs` CI job checks guide coverage and the release download contract.
 
 ## Why Qbit?
 
