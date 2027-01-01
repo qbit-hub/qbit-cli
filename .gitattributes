@@ -10,3 +10,5 @@ AGENTS.md text eol=lf
 .qbit/toolkit/** text eol=lf
 docs/ai-tooling/** text eol=lf
 # qbit-toolkit:codex-ai-tooling:end
+
+scripts/package/*.sh text eol=lf
