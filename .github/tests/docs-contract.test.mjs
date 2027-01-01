@@ -5,7 +5,6 @@ import {test} from 'node:test';
 const repo = new URL('../../', import.meta.url);
 const exists = (path) => existsSync(new URL(path, repo));
 const read = (path) => readFileSync(new URL(path, repo), 'utf8');
-const redirects = JSON.parse(read('.github/pages/redirects.json'));
 
 const docs = 'user-docs/docs';
 const enDocs = 'user-docs/i18n/en/docusaurus-plugin-content-docs/current';
@@ -18,12 +17,6 @@ test('preserves both locales for each CLI guide', () => {
   for (const id of guides) {
     assert.ok(exists(`${docs}/${id}.md`), `fa:${id}`);
     assert.ok(exists(`${enDocs}/${id}.md`), `en:${id}`);
-    for (const [prefix, locale] of [['', 'fa'], ['/en', 'en']]) {
-      const path = `${prefix}/guide/${id}`;
-      assert.deepEqual(redirects.routes.find(([from]) => from === path), [
-        path, `${prefix}/cli/guide/${id}`, locale,
-      ]);
-    }
   }
 });
 

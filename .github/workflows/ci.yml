@@ -53,7 +53,4 @@ jobs:
           node-version: '24'
 
       - name: Validate the documentation contract
-        run: node --test .github/pages/docs-contract.test.mjs
-
-      - name: Build the legacy URL redirects
-        run: node .github/pages/build.mjs
+        run: node --test .github/tests/docs-contract.test.mjs

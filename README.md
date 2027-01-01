@@ -4,7 +4,7 @@ Qbit is a cross-platform developer command line that turns repetitive environmen
 
 ## User documentation & download
 
-The end-user guide, platform installation steps, command reference, configuration examples, and download links are published on the [Qbit Developer Docs Portal](https://docs.qbit.click/cli/). GitHub Pages forwards existing documentation URLs to the Portal.
+The end-user guide, platform installation steps, command reference, configuration examples, and download links are published on the [Qbit Developer Docs Portal](https://docs.qbit.click/cli/).
 
 The canonical Markdown and translations remain in `user-docs/`. The `user-docs` CI job checks guide coverage and the release download contract.
 
