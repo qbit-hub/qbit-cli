@@ -31,8 +31,8 @@
 
 ## User Documentation
 
-- Public end-user documentation lives under `user-docs/` and is rendered by the Qbit Developer Docs Portal.
-- Persian is the default locale and English lives under `user-docs/i18n/en/docusaurus-plugin-content-docs/current/`. Keep guide coverage in parity.
+- Public end-user documentation lives under `docs/` and is rendered by the Qbit Developer Docs Portal.
+- Persian is the default locale and English lives under `docs/i18n/en/`. Keep guide coverage in parity.
 - Ground command behavior in the current stable CLI source and tests. Keep download asset names aligned with `.github/workflows/release.yml` and `src/os/upgrade.rs`.
 - Validate the documentation contract with `node --test .github/tests/docs-contract.test.mjs`.
 

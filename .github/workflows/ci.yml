@@ -39,7 +39,7 @@ jobs:
         run: cargo build --release
 
   docs:
-    name: user-docs
+    name: documentation
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

@@ -6,8 +6,8 @@ const repo = new URL('../../', import.meta.url);
 const exists = (path) => existsSync(new URL(path, repo));
 const read = (path) => readFileSync(new URL(path, repo), 'utf8');
 
-const docs = 'user-docs/docs';
-const enDocs = 'user-docs/i18n/en/docusaurus-plugin-content-docs/current';
+const docs = 'docs';
+const enDocs = 'docs/i18n/en';
 const guides = [
   'getting-started', 'download-install', 'system-packages', 'project-scripts',
   'python', 'javascript', 'dart', 'upgrade', 'configuration', 'troubleshooting',
